@@ -1,0 +1,5 @@
+- Destructive operations must offer a dry-run and require explicit confirmation.
+- Read configuration from environment variables, never from hard-coded paths or committed secrets.
+- Prefer running the provided scripts over writing fresh REST or SDK code.
+- Run `python scripts/jira_client.py doctor --features` before attempting premium features.
+- When adding a skill, register it in the table at the top of `AGENTS.md`.
