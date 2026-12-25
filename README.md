@@ -7,6 +7,7 @@ Portable AI skills — one `SKILL.md` per capability, usable by Claude, GitHub C
 | Skill | What it does |
 |---|---|
 | **[jira](skills/jira/)** | Full Atlassian Jira coverage: create / update / transition / link issues, JQL search & saved filters, sprints & boards, attachments, ADF comments, bulk ops, plus premium features (Advanced Roadmaps / Plans, Assets / AQL, Atlas, Rovo, Automation). |
+| **[idea-lab](skills/idea-lab/)** | Evidence-gated product idea validation: pain-point discovery, dated evidence ledger, fixed-rubric judging, improvement rounds, concept papers and validation tests. |
 
 PRDs for each skill live in [`docs/`](docs/).
 

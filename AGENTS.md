@@ -7,6 +7,7 @@ This repo hosts portable AI **skills** — markdown contracts that any agent can
 | Skill | Use when | Entry point |
 |---|---|---|
 | **jira** | The user mentions Jira, an issue key like `ABC-123`, JQL, a project, sprint, board, epic, roadmap, Assets/CMDB, Atlas, Rovo, automation rules, or asks to create / find / change a ticket. | [`skills/jira/SKILL.md`](skills/jira/SKILL.md) |
+| **idea-lab** | The user wants to validate, rank or improve product ideas, find pain points, check demand, or write a concept paper or evidence ledger. | [`skills/idea-lab/SKILL.md`](skills/idea-lab/SKILL.md) |
 
 When a skill's "use when" matches the user's request, **read its `SKILL.md` first** before doing anything else. Treat its instructions as authoritative for that domain.
 
